@@ -1,7 +1,7 @@
 {
-  "version_code": 16,
-  "version_name": "0.8.0",
-  "sha256": "591f11b78de860963be5b74e67679d8e5e78fb5474a8d0b0c8433a88a67e2a3a",
-  "apk_url": "https://v6.gh-proxy.org/https://github.com/9cliuj/mokayindex/releases/download/v0.8.0/mokay.apk",
-  "release_notes": "新增机场资料反馈功能，还优化了点东西"
+  "version_code": 17,
+  "version_name": "0.8.1",
+  "sha256": "c964ec21bc5a7d766d53cfc720c345f4d1627e20092a949714537714def39cfe",
+  "apk_url": "https://v6.gh-proxy.org/https://github.com/9cliuj/mokayindex/releases/download/v0.8.1/mokay.apk",
+  "release_notes": "优化通告筛选、今日飞行缓存状态和底部导航。运行网和手册下载支持在 App 内打开。随包航路库沿用 0.8.0。"
 }
