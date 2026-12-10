@@ -1,7 +1,7 @@
 {
-  "version_code": 17,
-  "version_name": "0.8.1",
-  "sha256": "c964ec21bc5a7d766d53cfc720c345f4d1627e20092a949714537714def39cfe",
-  "apk_url": "https://v6.gh-proxy.org/https://github.com/9cliuj/mokayindex/releases/download/v0.8.1/mokay.apk",
-  "release_notes": "优化通告筛选、今日飞行缓存状态和底部导航。运行网和手册下载支持在 App 内打开。随包航路库沿用 0.8.0。"
+  "version_code": 18,
+  "version_name": "0.8.2",
+  "sha256": "7e8272f5e4522d6883cb35c011ba9f581200ef1f68f66b926987efafa669d269",
+  "apk_url": "https://github.com/9cliuj/mokayindex/releases/download/v0.8.2/mokay.apk",
+  "release_notes": "优化通告阅读和确认、今日飞行、手册下载与飞行经历。随包数据沿用 0.8.1。"
 }
