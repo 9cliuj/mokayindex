@@ -1,7 +1,7 @@
 {
-  "version_code": 18,
-  "version_name": "0.8.2",
-  "sha256": "7e8272f5e4522d6883cb35c011ba9f581200ef1f68f66b926987efafa669d269",
-  "apk_url": "https://github.com/9cliuj/mokayindex/releases/download/v0.8.2/mokay.apk",
-  "release_notes": "优化通告阅读和确认、今日飞行、手册下载与飞行经历。随包数据沿用 0.8.1。"
+  "version_code": 19,
+  "version_name": "0.8.3",
+  "sha256": "df502be58a36c15249e83dabbba3e1af2023495390cbd0a08976944a12adc458",
+  "apk_url": "https://github.com/9cliuj/mokayindex/releases/download/v0.8.3/mokay.apk",
+  "release_notes": "通告新增本机管理，支持稍后读、搜索个人备注、筛选离线可读通告和移除本机 PDF。优化待确认筛选。修复随记点击标签后光标位置，输入时可直接接在冒号后。随包数据沿用 0.8.2。"
 }
