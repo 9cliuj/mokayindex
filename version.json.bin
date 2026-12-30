@@ -1,7 +1,7 @@
 {
-  "version_code": 19,
-  "version_name": "0.8.3",
-  "sha256": "df502be58a36c15249e83dabbba3e1af2023495390cbd0a08976944a12adc458",
-  "apk_url": "https://github.com/9cliuj/mokayindex/releases/download/v0.8.3/mokay.apk",
-  "release_notes": "通告新增本机管理，支持稍后读、搜索个人备注、筛选离线可读通告和移除本机 PDF。优化待确认筛选。修复随记点击标签后光标位置，输入时可直接接在冒号后。随包数据沿用 0.8.2。"
+  "version_code": 20,
+  "version_name": "0.8.4",
+  "sha256": "4bbea1b8e9ac75d40fb48bde97a75c6ea69cfce79f452b3aee6ec6cdd20927e7",
+  "apk_url": "https://github.com/9cliuj/mokayindex/releases/download/v0.8.4/mokay.apk",
+  "release_notes": "航路天气和今日飞行升级离线底图，增强地形、道路和地名显示。优化天气解码、飞行经历和表单提交，新增按权限开放的运行情况与航行通告入口。随包参考航路更新至 104 条。"
 }
